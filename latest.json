@@ -1,0 +1,21 @@
+{
+  "version": "2026.12.03-0940",
+  "published": "2026-12-03T06:08:41Z",
+  "windows": {
+    "file": "SpVPN-windows-amd64.zip",
+    "md5": "3321cdcf03b31846e645003e6b7b1f48",
+    "coreMd5": "0a45949ee9048e4ea4622ce3d5687a05",
+    "size": 72394902,
+    "urls": [
+      "https://github.com/pepsitman/spvpn/releases/download/v2026.12.03-0940/SpVPN-windows-amd64.zip"
+    ]
+  },
+  "android": {
+    "file": "app-debug.apk",
+    "md5": "81fcc1c7354b229fb7abac3ed2daeca3",
+    "size": 103312823,
+    "urls": [
+      "https://github.com/pepsitman/spvpn/releases/download/v2026.12.03-0940/app-debug.apk"
+    ]
+  }
+}
