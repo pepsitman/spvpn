@@ -25,9 +25,13 @@ attacker.
 
 ## Windows updater
 
-The installed client checks `latest.json` at logon and every six hours, and
-replaces itself in place when `windows.md5` differs from the copy it has on
+The installed client checks `latest.json` at logon and every 30 minutes, and
+replaces itself in place when `windows.coreMd5` differs from the copy it has on
 disk. Nothing to run by hand.
+
+If GitHub is unreachable from the machine, the check is retried through the
+client's own tunnel (its SOCKS port, then its HTTP port) instead of failing —
+the update is fetched from the same repository either way.
 
 ## Verifying a download
 
