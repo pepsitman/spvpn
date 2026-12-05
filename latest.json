@@ -1,32 +1,42 @@
 {
-  "version": "2026.12.04-2307",
-  "published": "2026-12-04T19:39:19Z",
+  "version": "2026.12.05-1830",
+  "published": "2026-12-05T15:41:04Z",
   "windows": {
     "file": "SpVPN-windows-amd64.zip",
-    "md5": "a9871547b58d185f39f487e3dacec16c",
-    "coreMd5": "0c60c7f8825a5a95a3431a05d8543ca7",
-    "size": 72405971,
+    "md5": "51b4871012f805d26991980a1d089d3d",
+    "coreMd5": "b703330e4b4308b309cdbcb7bff3d762",
+    "size": 72556027,
     "urls": [
-      "https://github.com/pepsitman/spvpn/releases/download/v2026.12.04-2307/SpVPN-windows-amd64.zip"
+      "https://github.com/pepsitman/spvpn/releases/download/v2026.12.05-1830/SpVPN-windows-amd64.zip"
     ]
   },
   "android": {
     "file": "app-debug.apk",
-    "md5": "b90c3cd610ca624629d2310ecac674ae",
-    "size": 80408059,
+    "md5": "1d825ba8a8edecc76902850419177299",
+    "size": 80444923,
     "urls": [
-      "https://github.com/pepsitman/spvpn/releases/download/v2026.12.04-1735/app-debug.apk"
+      "https://github.com/pepsitman/spvpn/releases/download/v2026.12.05-1830/app-debug.apk"
     ],
-    "version": "2026.12.04-1735"
+    "version": "2026.12.05-1830"
   },
   "macos": {
-    "version": "2026.12.04-1735",
+    "version": "2026.12.05-1830",
     "file": "SpVPN-macos-arm64.zip",
-    "md5": "bffd0a76f70d6a74c42c9f428d75437a",
-    "coreMd5": "822c131dd130bb284f922118bf879786",
-    "size": 69411442,
+    "md5": "890c775bb2c488265b9bfbc95ab545c1",
+    "coreMd5": "2669b6f7066662c2f0b1ce8023df2527",
+    "size": 69371297,
     "urls": [
-      "https://github.com/pepsitman/spvpn/releases/download/v2026.12.04-1735/SpVPN-macos-arm64.zip"
+      "https://github.com/pepsitman/spvpn/releases/download/v2026.12.05-1830/SpVPN-macos-arm64.zip"
+    ]
+  },
+  "linux": {
+    "version": "2026.12.05-1830",
+    "file": "SpVPN-linux-amd64.tar.gz",
+    "md5": "5f9f2bfbaa9c6270dc058b7a8ebe2d0d",
+    "coreMd5": "b9de93eac77b354a435f51504b55d456",
+    "size": 40539145,
+    "urls": [
+      "https://github.com/pepsitman/spvpn/releases/download/v2026.12.05-1830/SpVPN-linux-amd64.tar.gz"
     ]
   }
 }
