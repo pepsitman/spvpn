@@ -1,19 +1,19 @@
 {
   "version": "2026.12.10-1000",
-  "published": "2026-12-10T15:07:40Z",
+  "published": "2026-12-10T15:24:36Z",
   "windows": {
     "file": "SpVPN-windows-amd64.zip",
-    "md5": "4c8ac1e0c19e2d7e7b36d85d69a6f04a",
-    "coreMd5": "0aab9802b2ec0d4e35f0798c3c36ce06",
-    "size": 73031042,
+    "md5": "e84892ddd7af2260b438e33fface497f",
+    "coreMd5": "c1a16780cbd7ec41d33dca104d1bb9a5",
+    "size": 72950164,
     "urls": [
       "https://github.com/pepsitman/spvpn/releases/download/v2026.12.10-1000/SpVPN-windows-amd64.zip"
     ]
   },
   "android": {
     "file": "app-debug.apk",
-    "md5": "1d56555e9c9f0df9f2a350e0f4a35ffa",
-    "size": 80514555,
+    "md5": "0e84106eeec41a1c999d7b8f2b1d7579",
+    "size": 80518651,
     "urls": [
       "https://github.com/pepsitman/spvpn/releases/download/v2026.12.10-1000/app-debug.apk"
     ]
@@ -31,9 +31,9 @@
   "linux": {
     "version": "2026.12.10-1000",
     "file": "SpVPN-linux-amd64.tar.gz",
-    "md5": "3292cca1eeb0651cb8d680718be18da4",
-    "coreMd5": "fd3eb3a6f7606d08beaf0c8f6cb13b17",
-    "size": 40864297,
+    "md5": "79d57663dce31328e498e62c83e67a7d",
+    "coreMd5": "fe309175742db5f31371b4ea245a2b18",
+    "size": 40897511,
     "urls": [
       "https://github.com/pepsitman/spvpn/releases/download/v2026.12.10-1000/SpVPN-linux-amd64.tar.gz"
     ]
