@@ -1,6 +1,6 @@
 {
   "version": "2026.12.10-1000",
-  "published": "2026-12-11T08:10:42Z",
+  "published": "2026-12-11T08:40:39Z",
   "windows": {
     "file": "SpVPN-windows-amd64.zip",
     "md5": "e84892ddd7af2260b438e33fface497f",
@@ -21,9 +21,9 @@
   "macos": {
     "version": "2026.12.10-1000",
     "file": "SpVPN-macos-arm64.zip",
-    "md5": "9e2d8f62cedf68920a51e03307ef6bd0",
-    "coreMd5": "784e1374d7ae27dcb49716effb0c6efa",
-    "size": 69832423,
+    "md5": "0d1fbe2a03a1cec5a95d0040ec0cab01",
+    "coreMd5": "1d19117f77caf8b5e8d74a6ac59c2167",
+    "size": 69857787,
     "urls": [
       "https://github.com/pepsitman/spvpn/releases/download/v2026.12.10-1000/SpVPN-macos-arm64.zip"
     ]
