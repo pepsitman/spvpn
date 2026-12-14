@@ -40,6 +40,10 @@ A free, multi-platform VPN built to **stay connected in any conditions**
 - **هدف پنهان‌کاری، محافظت از «روش اتصال» است تا از کار نیفتد** — نه پنهان
   کردن چیزی از تو. امنیت خودِ ترافیک کار پروتکل است (TLS، Reality، WireGuard
   و بقیه)، نه بسته بودن سورس.
+- **سابقه‌ی سایت‌هایی که باز می‌کنی را نگه نمی‌داریم.** تله‌متری در سطح دستگاه
+  است نه در سطح مقصد: نسخه، پلتفرم، موتور فعال، کشور خروج، مدت اتصال، و
+  مشخصات همان خط (اپراتور و شهر) تا بشود فهمید یک نسخه خراب است و کدام خط
+  درگیر شده. هیچ فیلدی نمی‌گوید کدام سایت را باز کردی.
 - کد بسته است، پس **هیچ‌وقت از تو نمی‌خواهیم بدون دلیل به ما اعتماد کنی.**
   هر وقت خواستی با ابزار خودت (Wireshark، `tcpdump`، یک پروکسی واسط) ترافیک
   را ببین و مطمئن شو چیزی جز همان تونل از دستگاهت بیرون نمی‌رود.
@@ -72,6 +76,11 @@ reason: some tools use secrecy as cover while shipping malware. We are not that:
 - **The secrecy protects the *method*, not something hidden from you.** Keeping
   the connection working is the point. Protecting your traffic is the protocol's
   job (TLS, Reality, WireGuard, and the rest), not the source being closed.
+- **We keep no record of the sites you visit.** Telemetry is about the device,
+  not the destination: version, platform, active engine, exit country, how long
+  the connection lasted, and the line itself (carrier and city) so a broken
+  release can be traced to the line it broke on. No field says which site you
+  opened.
 - The code is closed, so **never take our word for it.** Any time you want,
   inspect the traffic yourself with your own tools (Wireshark, `tcpdump`, an
   intercepting proxy) and confirm that nothing but the tunnel leaves your
