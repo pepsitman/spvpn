@@ -1,42 +1,42 @@
 {
-  "version": "2026.12.14-1627",
-  "published": "2026-12-14T13:10:13Z",
+  "version": "2026.12.14-1727",
+  "published": "2026-12-14T14:08:06Z",
   "windows": {
     "file": "SpVPN-windows-amd64.zip",
-    "md5": "db7852c7e382b1587595d7abd6cbb4f0",
-    "coreMd5": "774f8719a775b3db58ae0f521ec79bba",
-    "size": 73135277,
+    "md5": "45361a6e47c8f780505a5aa033b218da",
+    "coreMd5": "dbe1f5c2184b2db08dacbfbb02df3cc6",
+    "size": 73156508,
     "urls": [
-      "https://github.com/pepsitman/spvpn/releases/download/v2026.12.14-1627/SpVPN-windows-amd64.zip"
+      "https://github.com/pepsitman/spvpn/releases/download/v2026.12.14-1727/SpVPN-windows-amd64.zip"
     ]
   },
   "android": {
     "file": "app-debug.apk",
-    "md5": "ef41959972ffc8d8616a03fbb9830dd7",
+    "md5": "2c7c9c5bca58bda265f0aa29e6791e7e",
     "size": 80571899,
     "urls": [
-      "https://github.com/pepsitman/spvpn/releases/download/v2026.12.14-1627/app-debug.apk"
+      "https://github.com/pepsitman/spvpn/releases/download/v2026.12.14-1727/app-debug.apk"
     ],
-    "version": "2026.12.14-1627"
+    "version": "2026.12.14-1727"
   },
   "macos": {
-    "version": "2026.12.14-1627",
+    "version": "2026.12.14-1727",
     "file": "SpVPN-macos-arm64.zip",
-    "md5": "40a721d7a0d675ee5282c87fa8e1f141",
-    "coreMd5": "962d98ff91a7f3d9a43112f52b8bd50a",
-    "size": 69872802,
+    "md5": "480ac1bac6215165e27da6ce572afb7b",
+    "coreMd5": "bfe6ea937cd339e2c964b1fa24fa9738",
+    "size": 69871403,
     "urls": [
-      "https://github.com/pepsitman/spvpn/releases/download/v2026.12.14-1627/SpVPN-macos-arm64.zip"
+      "https://github.com/pepsitman/spvpn/releases/download/v2026.12.14-1727/SpVPN-macos-arm64.zip"
     ]
   },
   "linux": {
-    "version": "2026.12.14-1627",
+    "version": "2026.12.14-1727",
     "file": "SpVPN-linux-amd64.tar.gz",
-    "md5": "01d5bb9d73c5edb563b09c7ee54ca31d",
-    "coreMd5": "5e5e030e54341d71cdfe04d4d78a88a5",
-    "size": 41118369,
+    "md5": "6f04d7cef0edfb0ee7e5a38390380674",
+    "coreMd5": "8a0523ce410cd260b623106259f61b82",
+    "size": 41092211,
     "urls": [
-      "https://github.com/pepsitman/spvpn/releases/download/v2026.12.14-1627/SpVPN-linux-amd64.tar.gz"
+      "https://github.com/pepsitman/spvpn/releases/download/v2026.12.14-1727/SpVPN-linux-amd64.tar.gz"
     ]
   }
 }
