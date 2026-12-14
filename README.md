@@ -1,14 +1,16 @@
 # SpVPN
 
-A free, multi-platform VPN built to **stay connected in any conditions** — و یک
-وی‌پی‌ان رایگان که تلاش می‌کند **در هر شرایطی وصل بماند**.
+A free, multi-platform VPN built to **stay connected in any conditions**
 
-📣 **کانال تلگرام / Telegram channel:** [**t.me/spvpn_core**](https://t.me/spvpn_core)
-— اعلان نسخه‌ها، تغییرات، و خبر وقتی چیزی خراب می‌شود / release notes, what
-changed, and word when something breaks.
+یک وی‌پی‌ان رایگان که تلاش می‌کند **در هر شرایطی وصل بماند**
 
-**⬇️ دانلود / Downloads:** [**Releases**](../../releases/latest) ·
-macOS · Windows · Linux · Android
+📣 **کانال تلگرام:** [**t.me/spvpn_core**](https://t.me/spvpn_core) — اعلان نسخه‌ها، تغییرات، و خبر وقتی چیزی خراب می‌شود
+
+📣 **Telegram channel:** [**t.me/spvpn_core**](https://t.me/spvpn_core) — release notes, what changed, and word when something breaks
+
+**⬇️ دانلود:** [**Releases**](../../releases/latest) · macOS · Windows · Linux · Android
+
+**⬇️ Downloads:** [**Releases**](../../releases/latest) · macOS · Windows · Linux · Android
 
 ---
 
@@ -36,8 +38,6 @@ macOS · Windows · Linux · Android
   است نه در سطح مقصد: نسخه، پلتفرم، موتور فعال، کشور خروج، مدت اتصال، و
   مشخصات همان خط (اپراتور و شهر) تا بشود فهمید یک نسخه خراب است و کدام خط
   درگیر شده. هیچ فیلدی نمی‌گوید کدام سایت را باز کردی.
-- **هسته‌ها پروژه‌های شناخته‌شده‌اند** (xray-core، sing-box، Tor) که به‌صورت
-  کتابخانه لینک شده‌اند؛ چیزی در لایه‌ی رمزنگاری از خودمان اختراع نکرده‌ایم.
 - کد بسته است، پس **هیچ‌وقت از تو نمی‌خواهیم بدون دلیل به ما اعتماد کنی.**
   هر وقت خواستی با ابزار خودت (Wireshark، `tcpdump`، یک پروکسی واسط) ترافیک
   را ببین و مطمئن شو چیزی جز همان تونل از دستگاهت بیرون نمی‌رود.
@@ -73,8 +73,6 @@ reason: some tools use secrecy as cover while shipping malware. We are not that:
   the connection lasted, and the line itself (carrier and city) so a broken
   release can be traced to the line it broke on. No field says which site you
   opened.
-- **The engines are known projects** (xray-core, sing-box, Tor) linked as
-  libraries; we invented nothing in the crypto layer.
 - The code is closed, so **never take our word for it.** Any time you want,
   inspect the traffic yourself with your own tools (Wireshark, `tcpdump`, an
   intercepting proxy) and confirm that nothing but the tunnel leaves your
