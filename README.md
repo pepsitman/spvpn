@@ -1,18 +1,24 @@
 # SpVPN
 
-A free, multi-platform VPN built to **stay connected in any conditions**
+<div dir="rtl" align="right">
 
 یک وی‌پی‌ان رایگان که تلاش می‌کند **در هر شرایطی وصل بماند**
 
 📣 **کانال تلگرام:** [**t.me/spvpn_core**](https://t.me/spvpn_core) — اعلان نسخه‌ها، تغییرات، و خبر وقتی چیزی خراب می‌شود
 
-📣 **Telegram channel:** [**t.me/spvpn_core**](https://t.me/spvpn_core) — release notes, what changed, and word when something breaks
-
 **⬇️ دانلود:** [**Releases**](../../releases/latest) · macOS · Windows · Linux · Android
+
+</div>
+
+A free, multi-platform VPN built to **stay connected in any conditions**
+
+📣 **Telegram channel:** [**t.me/spvpn_core**](https://t.me/spvpn_core) — release notes, what changed, and word when something breaks
 
 **⬇️ Downloads:** [**Releases**](../../releases/latest) · macOS · Windows · Linux · Android
 
 ---
+
+<div dir="rtl" align="right">
 
 ## 🇮🇷 چرا سورس باز نیست
 
@@ -44,6 +50,8 @@ A free, multi-platform VPN built to **stay connected in any conditions**
 
 اگر با این مرز راحت نیستی، انتخابش با توست — ولی صادق باشیم: VPN‌ای که
 روش‌هایش برای همه باز باشد، روی خطی مثل این دوام نمی‌آورد.
+
+</div>
 
 ---
 
@@ -85,6 +93,8 @@ whose methods are open to everyone does not survive on a line like this one.
 
 ## نصب / Install
 
+<div dir="rtl" align="right">
+
 | پلتفرم | فایل |
 |---|---|
 | macOS (Apple Silicon) | `SpVPN-macos-arm64.zip` (آپدیتر خودکار) یا `SpVPN-macos-arm64.dmg` |
@@ -93,9 +103,12 @@ whose methods are open to everyone does not survive on a line like this one.
 | Android | `app-debug.apk` |
 
 آپدیترها نسخه را از [`latest.json`](../../raw/main/latest.json) می‌خوانند و با
-`md5` مقایسه می‌کنند، پس نصب دستی هم به‌طور خودکار به‌روز می‌شود / The updaters
-compare `md5` against `latest.json`, so even a manual install keeps itself
-current.
+`md5` مقایسه می‌کنند، پس نصب دستی هم به‌طور خودکار به‌روز می‌شود.
+
+</div>
+
+The updaters compare `md5` against [`latest.json`](../../raw/main/latest.json),
+so even a manual install keeps itself current.
 
 ---
 
