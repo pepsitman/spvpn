@@ -20,6 +20,24 @@ A free, multi-platform VPN built to **stay connected in any conditions**
 
 <div dir="rtl" align="right">
 
+## ✨ ویژگی‌ها
+
+- **انتخاب کشور** — می‌توانی کشور خروج را خودت انتخاب کنی.
+- **دسترسی از LAN** — دستگاه‌های دیگر شبکه می‌توانند از این پروکسی استفاده کنند: SOCKS5 روی پورت `10900` و HTTP روی پورت `10911`.
+- **حالت Battery saver** — سعی می‌کند مصرف باتری دستگاهت را کمتر کند و با قدرت کمتر، اتصال را پایدار نگه دارد.
+
+</div>
+
+## ✨ Features
+
+- **Country selection** — choose your exit country.
+- **LAN access** — other devices on your network can use this proxy: SOCKS5 on port `10900` and HTTP on port `10911`.
+- **Battery saver** — tries to use less battery on your device and keeps your connection stable at lower power.
+
+---
+
+<div dir="rtl" align="right">
+
 ## 🇮🇷 چرا سورس باز نیست
 
 ما می‌خواهیم در هر شرایطی وصل بمانیم و رایگان بمانیم. روی خطی کار می‌کنیم که
