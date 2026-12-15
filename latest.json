@@ -1,6 +1,6 @@
 {
   "version": "2026.12.15-2242",
-  "published": "2026-12-15T20:15:57Z",
+  "published": "2026-12-15T20:49:06Z",
   "windows": {
     "file": "SpVPN-windows-amd64.zip",
     "md5": "582d5d0085fad0c652e0592b925c269e",
@@ -11,11 +11,11 @@
     ]
   },
   "android": {
-    "file": "app-debug.apk",
+    "file": "SP-VPN.apk",
     "md5": "ba47c30f9c0a00775b6f5c5a0ee94734",
     "size": 80612859,
     "urls": [
-      "https://github.com/pepsitman/spvpn/releases/download/v2026.12.15-2242/app-debug.apk"
+      "https://github.com/pepsitman/spvpn/releases/download/v2026.12.15-2242/SP-VPN.apk"
     ],
     "version": "2026.12.15-2242"
   },
