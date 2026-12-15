@@ -118,7 +118,7 @@ whose methods are open to everyone does not survive on a line like this one.
 | macOS (Apple Silicon) | `SpVPN-macos-arm64.zip` (آپدیتر خودکار) یا `SpVPN-macos-arm64.dmg` |
 | Windows | `SpVPN-windows-amd64.zip` (آپدیتر خودکار) |
 | Linux | `SpVPN-linux-amd64.tar.gz` |
-| Android | `app-debug.apk` |
+| Android | `SP-VPN.apk` |
 
 آپدیترها نسخه را از [`latest.json`](../../raw/main/latest.json) می‌خوانند و با
 `md5` مقایسه می‌کنند، پس نصب دستی هم به‌طور خودکار به‌روز می‌شود.
