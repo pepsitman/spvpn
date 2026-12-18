@@ -1,32 +1,42 @@
 {
-  "version": "2026.12.17-1017",
-  "published": "2026-12-17T07:30:59Z",
+  "version": "2026.12.18-1522",
+  "published": "2026-12-18T12:08:14Z",
   "windows": {
     "file": "SpVPN-windows-amd64.zip",
-    "md5": "582d5d0085fad0c652e0592b925c269e",
-    "coreMd5": "82ae3cd62cc119f63ee59d17abe269e4",
-    "size": 73108679,
+    "md5": "30e0b71b7848ca2608ae604340a43643",
+    "coreMd5": "57137141b6d9c164977a1fc18142592c",
+    "size": 73140070,
     "urls": [
-      "https://github.com/pepsitman/spvpn/releases/download/v2026.12.17-1017/SpVPN-windows-amd64.zip"
+      "https://github.com/pepsitman/spvpn/releases/download/v2026.12.18-1522/SpVPN-windows-amd64.zip"
     ]
   },
   "android": {
     "file": "SP-VPN.apk",
-    "md5": "c675cbd9b036a5a8912a5c9962ec881f",
-    "size": 80612859,
+    "md5": "b137d1f307a39ce93c1d21a001e5d727",
+    "size": 80616955,
     "urls": [
-      "https://github.com/pepsitman/spvpn/releases/download/v2026.12.17-1017/SP-VPN.apk"
+      "https://github.com/pepsitman/spvpn/releases/download/v2026.12.18-1522/SP-VPN.apk"
     ],
-    "version": "2026.12.17-1017"
+    "version": "2026.12.18-1522"
+  },
+  "macos": {
+    "version": "2026.12.18-1522",
+    "file": "SpVPN-macos-arm64.zip",
+    "md5": "154058badb26a8b2e3faf057831b7d06",
+    "coreMd5": "ffa0b0e9663f7b3ec84c119bd37d4834",
+    "size": 69817897,
+    "urls": [
+      "https://github.com/pepsitman/spvpn/releases/download/v2026.12.18-1522/SpVPN-macos-arm64.zip"
+    ]
   },
   "linux": {
-    "version": "2026.12.17-1017",
+    "version": "2026.12.18-1522",
     "file": "SpVPN-linux-amd64.tar.gz",
-    "md5": "fc63dea2ffb1bc06bf52b8502d95826e",
-    "coreMd5": "7895428d1e1e67131882533f7d2b4edc",
-    "size": 41120704,
+    "md5": "c2f61d40220540f8a31d188064ff4ea9",
+    "coreMd5": "3e12dcee684d3e587ebe2cfc96c46d51",
+    "size": 41140761,
     "urls": [
-      "https://github.com/pepsitman/spvpn/releases/download/v2026.12.17-1017/SpVPN-linux-amd64.tar.gz"
+      "https://github.com/pepsitman/spvpn/releases/download/v2026.12.18-1522/SpVPN-linux-amd64.tar.gz"
     ]
   }
 }
