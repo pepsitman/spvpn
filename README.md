@@ -117,16 +117,18 @@ whose methods are open to everyone does not survive on a line like this one.
 |---|---|
 | macOS (Apple Silicon) | `SpVPN-macos-arm64.zip` (آپدیتر خودکار) یا `SpVPN-macos-arm64.dmg` |
 | Windows | `SpVPN-windows-amd64.zip` (آپدیتر خودکار) |
-| Linux | `SpVPN-linux-amd64.tar.gz` |
+| Linux | `SpVPN-linux-amd64.tar.gz` (آپدیتر خودکار؛ `sudo bash install.sh`) |
 | Android | `SP-VPN.apk` |
 
 آپدیترها نسخه را از [`latest.json`](../../raw/main/latest.json) می‌خوانند و با
-`md5` مقایسه می‌کنند، پس نصب دستی هم به‌طور خودکار به‌روز می‌شود.
+`md5` مقایسه می‌کنند؛ روی لینوکس `install.sh` آپدیتر را به‌صورت تایمر systemd
+نصب می‌کند، پس نسخهٔ نصب‌شده خودکار به‌روز می‌شود.
 
 </div>
 
-The updaters compare `md5` against [`latest.json`](../../raw/main/latest.json),
-so even a manual install keeps itself current.
+The updaters compare `md5` against [`latest.json`](../../raw/main/latest.json);
+on Linux `install.sh` registers the updater as a systemd timer, so an installed
+copy keeps itself current.
 
 ---
 
